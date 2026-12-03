@@ -1,0 +1,125 @@
+.navbar {
+  position: sticky;
+  z-index: 5;
+  top: 0;
+  display: flex;
+  min-height: 76px;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+  padding: 14px max(6vw, 32px);
+  border-bottom: 1px solid #203348;
+  background: #0b1826ed;
+  backdrop-filter: blur(14px);
+}
+
+.logo {
+  color: #f3f8fc;
+  font-size: 1.55rem;
+  font-weight: 850;
+  letter-spacing: -0.06em;
+  text-decoration: none;
+}
+
+.logo span {
+  color: #39d6dc;
+}
+
+.nav-links,
+.nav-buttons {
+  display: flex;
+  align-items: center;
+}
+
+.nav-links {
+  gap: 28px;
+}
+
+.nav-link {
+  display: inline-flex;
+  align-items: center;
+  gap: 7px;
+  color: #a6b8ca;
+  font-size: 0.9rem;
+  font-weight: 600;
+  text-decoration: none;
+  transition: color 150ms ease;
+}
+
+.nav-link:hover,
+.nav-link.active {
+  color: #f3f8fc;
+}
+
+.cart-badge {
+  display: grid;
+  min-width: 20px;
+  height: 20px;
+  padding: 0 5px;
+  place-items: center;
+  border-radius: 999px;
+  color: #071321;
+  background: #39d6dc;
+  font-size: 0.72rem;
+  font-weight: 800;
+}
+
+.nav-buttons {
+  gap: 10px;
+}
+
+.login-btn,
+.register-btn {
+  display: inline-flex;
+  min-height: 38px;
+  align-items: center;
+  justify-content: center;
+  padding: 8px 14px;
+  border: 1px solid #30445a;
+  border-radius: 8px;
+  color: #e6eef5;
+  background: transparent;
+  cursor: pointer;
+  font: inherit;
+  font-size: 0.85rem;
+  font-weight: 700;
+  text-decoration: none;
+  transition: border-color 150ms ease, background 150ms ease;
+}
+
+.login-btn:hover {
+  border-color: #39d6dc;
+  background: #142638;
+}
+
+.register-btn {
+  border-color: #39d6dc;
+  color: #071321;
+  background: #39d6dc;
+}
+
+.register-btn:hover {
+  background: #67e5e8;
+}
+
+.nav-greeting {
+  color: #c2d0dc;
+  font-size: 0.88rem;
+  white-space: nowrap;
+}
+
+@media (max-width: 900px) {
+  .navbar {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 14px 28px;
+    padding: 14px 18px;
+  }
+
+  .nav-links {
+    order: 1;
+    width: 100%;
+    justify-content: center;
+    gap: clamp(12px, 4vw, 28px);
+  }
+}
